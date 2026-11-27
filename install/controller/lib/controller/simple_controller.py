@@ -1,1 +1,0 @@
-/home/sidibe/fall/src/controller/simple_controller.py

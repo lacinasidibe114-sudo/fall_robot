@@ -1,1 +1,0 @@
-/home/sidibe/fall/src/controller/launch/real_robot.launch.py
